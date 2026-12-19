@@ -151,7 +151,7 @@
     "tailwindcss": "4.1.11",
     "happy-dom": "20.10.6",
     "typescript": "catalog:",
-    "vite": "^6.3.5",
+    "vite": "^6.4.6",
     "vite-tsconfig-paths": "^5.1.4",
     "vitest": "3.2.7",
     "wrangler": "catalog:"
