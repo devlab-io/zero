@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "drizzle-kit": "catalog:",
-    "react-router": "7.18.1",
+    "react-router": "7.18.5",
     "zod": "4.1.1",
     "zod-to-json-schema": "3.24.6"
   },
