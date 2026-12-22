@@ -81,7 +81,7 @@
     "react": "catalog:",
     "remeda": "2.21.3",
     "resend": "catalog:",
-    "sanitize-html": "^2.16.0",
+    "sanitize-html": "^2.18.2",
     "string-strip-html": "^13.4.12",
     "superjson": "catalog:",
     "twilio": "5.7.0",
